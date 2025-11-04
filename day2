@@ -1,0 +1,24 @@
+
+core modules :
+
+file system : the file system allow the modules work with files on a system,
+ read write, update,delete, rename create folder.
+
+ sync , async two methods used for file system.
+to create the file or over ride the file this method sync method
+
+uppend file: uppendFile() , its is the added data , does not use syn process
+read file: use the sync and async process
+writefile():
+rename():
+unlink():
+exist():
+
+task:  create the file system
+
+ any 5 interviw ques
+ fs => read , write , 
+
+os module:
+    what is os module
+the os module in node js helps to access system information like platform,os,path...etc

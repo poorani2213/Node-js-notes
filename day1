@@ -1,0 +1,121 @@
+day-1
+
+      task :
+
+why we use backend can we use  same backend in the react if does not possible why?
+
+node: 
+1. the node is a run time environment,that allows u to run javascript 
+out side the browser.
+
+2.blocking and non blocking and event driven architecture
+
+3. core modules:
+    * if else - file system opertion
+    * http , os, url
+    * path - path for manipulation
+    * for events handling
+
+4. npm : is techanicaly saparate to its is in a intergral part of nose-js 
+  npm & npx
+
+5. event looping
+
+what is cli, commend prompt why we use that?
+
+import , export=>common js or es6 features.
+
+common js
+require() - import
+ module export ----- for export
+
+*advantages and disadvantages is common js method  and es6 method*   
+
+npm init -y =>package json
+
+task : import , export => use  
+
+---------------------------------------------------------------------
+
+
+
+
+
+1. what is node js?
+   -------------------
+
+    Node.js is a runtime environment that allows you to run JavaScript code outside a web browser, usually  run on a server.
+
+why we use node js
+    
+    * fast performance : It works very quickly because it’s built on Chrome’s V8 engine(base)
+    (the same engine that runs JavaScript in Chrome).
+   
+     *use : for easily real time apps like live application ex- chat gpt, chrome, youtube, delivery apps.
+
+what node js can do
+ 1. http normal website communication like =>whatsapp,  Client me→ Request → Server → Response → Finished
+
+2. Files read and write (access) ex- form => fill => save =>node js (use)
+
+3. its is used real time apps like whatsapp, utube , chat
+
+
+
+2. 2.blocking and non blocking and event driven architecture?
+--------------------------------------------------
+
+ blocking:
+
+       * its is a Synchronous process
+       * one work => finish =>wait then work(finish) => next work => move its is blocking process
+       *program => line by line => serial =>executed
+       *program => slow => run => full program => wait
+
+
+nonblocking:
+       
+      *It is an Asynchronous process.
+       *the  program does not wait — it moves to the next task.
+       *It can do multiple works at the same time.
+ *The result comes later, and it is handled by a callback or promise.
+
+event driven architecture:
+
+        When something happens, the program does something
+         ex- When you click a button (event) → a message shows (reaction)
+
+
+
+3. core modules:
+    * if else - file system opertion
+    * http , os, url
+    * path - path for manipulation
+    * for events handling
+ 
+
+ core modules: node js  inbulit => features (its  meams Node.js has inbuilt features means —
+it already has some tools and functions inside it.
+So, we don’t need to install them separately.
+We can use them directl)
+
+    * file-system :  Files create, read, write, delete => used 
+    * http: communication rule between Client and Server.ex whatsapp
+    *os : operating system os=> check
+    *URL = work with website address
+     * Path = work with file or folder path
+
+
+
+
+4.npm : is techanicaly saparate to its is in a intergral part of nose-js 
+  npm & np
+
+     npm : npm is used to install and manage packages (modules) in Node.js.
+     npx runs a package for one-time use.
+
+
+5. cli:Command Line Interface
+
+        CLI is a place where we type commands (text) to talk to the computer or software.
+        but CLI = text based
